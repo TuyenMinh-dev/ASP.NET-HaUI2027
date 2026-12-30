@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - My ASP.NET Application</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    
+<style>
+       body{
+           background-color: #c3c3c3;
+           font-family: Calibri;
+           margin: 0;
+       }
+       .khung {
+            width: 75%;                  /* Hộp rộng 75% màn hình để lộ nền xám 2 bên */
+            margin: 20px auto;           /* Cách trên/dưới 20px, "auto" giúp tự căn giữa */
+            background-color: #ffffff;   /* Nền hộp màu trắng */
+        }
+        .banner {
+            background-color: #00a2e8;   /* Màu xanh banner theo đề */
+            color: #ffffff;              /* Chữ trắng */
+            text-align: center;          /* Căn giữa chữ "Kiểm tra 1" */
+            font-size: 28px;             /* Cỡ chữ tiêu đề */
+            padding: 25px 0;             /* Tạo độ dày trên/dưới cho banner */
+        }
+        .menu {
+            background-color: #99d9ea;   /* Màu xanh link theo đề */
+            border-top: 2px solid #ffffff; /* Đường viền trắng mảnh ngăn với banner */
+            text-align: center;          /* Căn giữa 2 đường link */
+            padding: 8px 0;
+        }
+        .menu a {                        /* do Html.ActionLink sinh ra thẻ <a> nên chỉnh ở đây */
+           color: #000000;              /* Đổi chữ link thành màu đen */
+           text-decoration: none;       /* Bỏ dấu gạch chân mặc định của link */
+           margin: 0 15px;              /* Tạo khoảng cách giữa 2 link */
+        }
+        .noidung {
+            padding: 20px;               /* Tạo khoảng trống để bảng không dính sát mép */
+        }
+        .noidung table {
+            margin: 0 auto;
+            border-collapse: collapse;
+         }
+        .noidung h3{
+            text-align:center;
+        }
+        .noidung th, .noidung td {
+            border: 1px solid #000000;
+            padding: 6px 12px;
+        }
+</style>
+</head>
+<body>
+    <div class="khung">
+        <div class="banner">Kiem tra 1</div>
+        <div class="menu">
+            @Html.ActionLink("Hien thi danh sach", "Index", "QuanlyNhanvien")
+            @Html.ActionLink("Nhap du lieu", "Nhap", "QuanlyNhanvien")
+        </div>
+        
+        <div class="noidung">
+             @RenderBody()
+        </div>
+    </div>
+       
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

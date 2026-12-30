@@ -1,0 +1,42 @@
+﻿
+@model TX1_1.Models.Nhanvien
+@{
+    ViewBag.Title = "Xuat danh sach";
+}
+
+<h3>Thong tin nhan vien vua nhap</h3>
+<table border="1" cellpadding="5" cellspacing="0">
+    <tr>
+        <td>Ma nhan vien:</td>
+        <td>@Model.manv</td>
+    </tr>
+
+    <tr>
+        <td>Ho ten:</td>
+        <td>@Model.hoten</td>
+    </tr>
+
+    <tr>
+    <tr>
+        <td>Dia chi:</td>
+        <td>
+           @Model.diachi
+        </td>
+    </tr>
+
+    <tr>
+        <td>So ngay lam:</td>
+        <td>@Model.songaylam</td>
+    </tr>
+
+    <tr>
+        <td>Luong ngay:</td>
+        <td>@Model.luongngay</td>
+    </tr>
+
+    <tr>
+        <td>Tien luong</td>
+        <td>@Model.tienluong</td>
+    </tr>
+</table>
+

@@ -1,0 +1,48 @@
+﻿
+@{
+    ViewBag.Title = "Nhap du lieu cho nhan vien";
+}
+
+<h3>Nhap thong tin cho nhan vien</h3>
+
+<form action="/QuanlyNhanvien/Nhap" method="post">
+    <table>
+        <tr>
+            <td>Ma nhan vien:</td>
+            <td><input type="text" name="manv" required /></td>
+        </tr>
+
+        <tr>
+            <td>Ho ten:</td>
+            <td><input type="text" name="hoten" required /></td>
+        </tr>
+
+        <tr>
+            <td>Dia chi:</td>
+            <td>
+                <select name="diachi">
+                    <option value="Ha Noi">Ha Noi</option>
+                    <option value="Hai Phong">Hai Phong</option>
+                    <option value="Quang Ninh">Quang Ninh</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>So ngay lam:</td>
+            <td><input type="number" name="songaylam" required/></td>
+        </tr>
+
+        <tr>
+            <td>Luong ngay:</td>
+            <td><input type="number" name="luongngay" required/></td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td><input type="submit" value="Nhap"/></td>
+        </tr>
+
+    </table>
+</form>
+
